@@ -27,6 +27,16 @@ namespace AdventOfCode.Helpers
 		}
 
 		public override string ToString() => $"[{Start}-{End}[";
+
+		public static Interval<T> Unordered(T a, T b)
+		{
+			return a < b ? new Interval<T>(a, b) : new Interval<T>(b, a);
+		}
+
+		public Interval<T> Shrink(T by)
+		{
+			return new Interval<T>(Start + by, End - by);
+		}
 	}
 
 	public static class IntervalExtensions

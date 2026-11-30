@@ -29,7 +29,8 @@ namespace AdventOfCode
 			// || (year, day) == (2023, 17)
 			//|| test == "extra" && year == 2020
 
-			|| (year, day) == (2024, 23)
+				//|| year==2025
+			|| (year, day) == (2025, 9)
 
 			//				|| !(year == 2019 && day == 18)// || year == 2023 && day == 22)
 
@@ -42,11 +43,36 @@ namespace AdventOfCode
 			//|| (year, day) == (2021, 12)
 			//|| (year, day) == (2022, 16)
 
+			//|| (year, day) == (2015, 19)
+			//|| (year, day) == (2017, 25)
+			//|| (year, day) == (2018, 16)
+			//|| (year, day) == (2018, 24)
+			//|| (year, day) == (2020, 4)
+			//|| (year, day) == (2020, 6)
+			//|| (year, day) == (2020, 16)
+			//|| (year, day) == (2020, 19)
+			//|| (year, day) == (2020, 20)
+			//|| (year, day) == (2020, 22)
+			//|| (year, day) == (2021, 4)
+			//|| (year, day) == (2021, 13)
+			//|| (year, day) == (2021, 19)
+			//|| (year, day) == (2022, 1)
+			//|| (year, day) == (2022, 5)
+			//|| (year, day) == (2022, 11)
+			//|| (year, day) == (2022, 13)
+			//|| (year, day) == (2023, 5)
+			//|| (year, day) == (2023, 13)
+			//|| (year, day) == (2023, 19)
+			//|| (year, day) == (2024, 5)
+			//|| (year, day) == (2024, 13)
+			//|| (year, day) == (2024, 15)
+			//|| (year, day) == (2024, 24)
+
 
 			);
 
 			//runner.Options.OnlyRunForInputs = true;
-			var iterations = 1;
+			var iterations = 3;
 			//iterations = 1000;
 
 			if (iterations == 1)

@@ -16,6 +16,8 @@ namespace AdventOfCode.Helpers
 		}
 
 		public int ManhattanDistanceTo(Point3D o) => Math.Abs(X - o.X) + Math.Abs(Y - o.Y) + Math.Abs(Z - o.Z);
+		public double EuclidianDistanceTo(Point3D o) => Math.Sqrt(Square(X - o.X) + Square(Y - o.Y) + Square(Z - o.Z));
+		private static double Square(double x) => x * x;
 
 		public override string ToString() => $"<{X},{Y},{Z}>";
 		public override int GetHashCode() => HashCodeValue;

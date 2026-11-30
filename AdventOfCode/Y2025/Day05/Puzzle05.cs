@@ -15,6 +15,7 @@ namespace AdventOfCode.Y2025.Day05
 		{
 			Run("test1").Part1(3).Part2(14);
 			Run("input").Part1(733).Part2(345821388687084);
+			Run("extra").Part1(782).Part2(353863745078671);
 		}
 
 		protected override long Part1(string[] input)

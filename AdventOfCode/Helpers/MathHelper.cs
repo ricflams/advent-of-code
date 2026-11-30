@@ -19,6 +19,11 @@ namespace AdventOfCode.Helpers
 			return a;
 		}
 
+		public static long GreatestCommonFactor(long[] v)
+		{
+			return v.Aggregate(GreatestCommonFactor);
+		}
+
 		public static long LeastCommonMultiple(params long[] values)
 		{
 			return values.Length == 1
