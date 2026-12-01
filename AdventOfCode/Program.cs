@@ -93,7 +93,7 @@ namespace AdventOfCode
 				runner.Options.Iterations = iterations;
 				var sw = Stopwatch.StartNew();
 				runner.RunAll();
-				var elapsedMsec = 1000.0 * sw.ElapsedTicks / Stopwatch.Frequency;
+				var elapsedMsec = sw.ElapsedMilliseconds;
 				Console.WriteLine($"Elapsed: {elapsedMsec / iterations:F2} ms");
 			}
 

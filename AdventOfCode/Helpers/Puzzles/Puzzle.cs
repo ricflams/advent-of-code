@@ -69,7 +69,7 @@ namespace AdventOfCode.Helpers.Puzzles
 		{
 			var units = Math.Round(elapsed / TimingBarUnit, MidpointRounding.AwayFromZero);
 			var bars = (int)Math.Min(units, TimingBar.Length);
-			var t = 1000.0 * elapsed.Ticks / Stopwatch.Frequency;
+			var t = 1000.0 * elapsed.TotalMilliseconds;
 			Console.Write($"[{TimingBar.Substring(0, bars),-10}] {t,7:F2} ms: ");
 			if (!Options.OnlyRunForInputs)
 			{
