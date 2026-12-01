@@ -8,7 +8,7 @@ namespace AdventOfCode
 	{
 		static void Main(string[] _)
 		{
-			//AdventOfCode.Helpers.PuzzleDay.GeneratePuzzles.Generate(2024); return;
+			//AdventOfCode.Helpers.PuzzleDay.GeneratePuzzles.Generate(2026); return;
 
 			var runner = new PuzzleRunner();
 
